@@ -1,6 +1,6 @@
 # Hi, I'm Valeria 👋
 
-I make history, folklore and nature apps with Claude. Most work right in your browser and as a free desktop app for **Windows, Mac and Linux**.
+I make history, folklore, nature and design apps with Claude. Most work right in your browser and as a free desktop app for **Windows, Mac and Linux**.
 
 <table>
 <tr>
@@ -22,6 +22,17 @@ A living atlas of Australian species. Click any spot on the map to see which pla
 A living 3D globe from open data: raise or lower the sea, see mountains rise, follow temperatures through the year, and watch 2 million years of human species and civilisation spread across the Earth. Zoom right in for sharp terrain.
 
 [Download for Windows](https://github.com/Sisyphus22/ember/releases/latest) · [Code](https://github.com/Sisyphus22/ember)
+
+</td>
+</tr>
+<tr>
+<td width="110" align="center"><a href="https://sisyphus22.github.io/ModelDesk-BIM/"><img src="https://raw.githubusercontent.com/Sisyphus22/ModelDesk-BIM/main/crates/creabim-app/assets/logo/png/modeldesk-app-icon-256.png" width="88" alt="ModelDesk BIM icon"></a></td>
+<td>
+
+### [ModelDesk BIM](https://sisyphus22.github.io/ModelDesk-BIM/)
+A free, open-source BIM modeller for architects: model the building once in 3D, and its plans, sections, elevations, sheets, schedules and IFC follow on their own. A modified version of [CreaBIM](https://github.com/chopinregis/CreaBIM) by Regis Benoit Brice Nde Tene, shared under the GPL-3.0.
+
+[Open the website](https://sisyphus22.github.io/ModelDesk-BIM/) · [Download the app](https://github.com/Sisyphus22/ModelDesk-BIM/releases/latest) · [Code](https://github.com/Sisyphus22/ModelDesk-BIM)
 
 </td>
 </tr>
