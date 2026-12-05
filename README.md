@@ -1,8 +1,30 @@
 # Hi, I'm Valeria 👋
 
-I make history and folklore apps with Claude. Every app works right in your browser, and as a free desktop app for **Windows, Mac and Linux**.
+I make history, folklore and nature apps with Claude. Most work right in your browser and as a free desktop app for **Windows, Mac and Linux**.
 
 <table>
+<tr>
+<td width="110" align="center"><a href="https://github.com/Sisyphus22/terra-australis"><img src="https://raw.githubusercontent.com/Sisyphus22/terra-australis/main/app/img/icon-192.png" width="88" alt="Terra Australis icon"></a></td>
+<td>
+
+### [Terra Australis](https://github.com/Sisyphus22/terra-australis)
+A living atlas of Australian species. Click any spot on the map to see which plants and animals have been recorded around it, then open a species for photos, flowering times, size and fire response. Runs on your own computer.
+
+[Download](https://github.com/Sisyphus22/terra-australis/releases/latest) · [How to run it](https://github.com/Sisyphus22/terra-australis#get-it-running-windows) · [Code](https://github.com/Sisyphus22/terra-australis)
+
+</td>
+</tr>
+<tr>
+<td width="110" align="center"><a href="https://github.com/Sisyphus22/ember"><img src="https://raw.githubusercontent.com/Sisyphus22/ember/main/build/icon.png" width="88" alt="Ember icon"></a></td>
+<td>
+
+### [Ember](https://github.com/Sisyphus22/ember)
+A living 3D globe from open data: raise or lower the sea, see mountains rise, follow temperatures through the year, and watch 2 million years of human species and civilisation spread across the Earth. Zoom right in for sharp terrain.
+
+[Download for Windows](https://github.com/Sisyphus22/ember/releases/latest) · [Code](https://github.com/Sisyphus22/ember)
+
+</td>
+</tr>
 <tr>
 <td width="110" align="center"><a href="https://sisyphus22.github.io/atlas-of-all-time/"><img src="https://sisyphus22.github.io/atlas-of-all-time/img/icon.png" width="88" alt="Atlas of All Time icon"></a></td>
 <td>
