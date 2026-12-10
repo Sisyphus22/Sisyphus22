@@ -4,6 +4,17 @@ I make history, folklore, nature and design apps with Claude. Most work right in
 
 <table>
 <tr>
+<td width="110" align="center"><a href="https://github.com/Sisyphus22/bimline"><img src="https://raw.githubusercontent.com/Sisyphus22/bimline/main/docs/bimline/icon.png" width="88" alt="Bimline icon"></a></td>
+<td>
+
+### [Bimline](https://github.com/Sisyphus22/bimline)
+A free BIM app for architecture with Revit-style ribbons: walls, doors, windows, floors, roofs and stairs, concrete columns and beams with rebar, steel columns with base plates and bolts, sections, schedules, sheets and IFC, plus an AI assistant that works with Claude, ChatGPT or Gemini.
+
+[Download the app](https://github.com/Sisyphus22/bimline/releases/latest) · [Code](https://github.com/Sisyphus22/bimline)
+
+</td>
+</tr>
+<tr>
 <td width="110" align="center"><a href="https://github.com/Sisyphus22/terra-australis"><img src="https://raw.githubusercontent.com/Sisyphus22/terra-australis/main/app/img/icon-192.png" width="88" alt="Terra Australis icon"></a></td>
 <td>
 
