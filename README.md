@@ -2,6 +2,18 @@
 
 I make history, folklore, nature and design apps with Claude. Most work right in your browser and as a free desktop app for **Windows, Mac and Linux**.
 
+## [Plan & Form Studio: see my website](https://sisyphus22.github.io/)
+
+### Draftline CAD, my drafting app for Windows
+
+<a href="https://sisyphus22.github.io/draftline.html"><img src="https://sisyphus22.github.io/media/draftline-app.png" width="640" alt="Draftline CAD, a drafting app for houses and interiors"></a>
+
+Precise 2D drafting for houses and interiors, with graphic styles and 3D to see it. Pay once: **$85 AUD** ($77.27 + GST).
+
+[See Draftline](https://sisyphus22.github.io/draftline.html) · [Buy it on Gumroad](https://8052372790352.gumroad.com/l/wyjfgp)
+
+## My free apps
+
 <table>
 <tr>
 <td width="110" align="center"><a href="https://github.com/Sisyphus22/terra-australis"><img src="https://raw.githubusercontent.com/Sisyphus22/terra-australis/main/app/img/icon-192.png" width="88" alt="Terra Australis icon"></a></td>
