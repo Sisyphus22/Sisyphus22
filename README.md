@@ -10,6 +10,8 @@ I make history, folklore, nature and design apps with Claude. Most work right in
 
 Precise 2D drafting for houses and interiors, with graphic styles and 3D to see it. Pay once: **$85 AUD** ($77.27 + GST).
 
+*Coded by Valeria Morich*
+
 [See Draftline](https://sisyphus22.github.io/draftline.html) · [Buy it on Gumroad](https://8052372790352.gumroad.com/l/wyjfgp)
 
 ## My free apps
