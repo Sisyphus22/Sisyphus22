@@ -4,6 +4,30 @@ I make history, folklore, nature and design apps with Claude. Most work right in
 
 ## [Plan & Form Studio: see my website](https://sisyphus22.github.io/)
 
+### [Terrain Explorer](https://sisyphus22.github.io/terrain-explorer/), with Terrax inside
+
+<a href="https://sisyphus22.github.io/terrain-explorer/"><img src="https://raw.githubusercontent.com/Sisyphus22/terrain-explorer/main/media/terrax-styles.jpg" width="640" alt="The Three Sisters in the Blue Mountains lifted out of the map and exploded into layers, in five drawing styles"></a>
+
+Explore the land anywhere on Earth: contours, 3D terrain and houses, water flow, and section cuts that go right down to the sea floor. Then pick a square and **Terrax** lifts it out of the map and explodes it into layers, as a drawing board in seven styles or a 3D model. Free, in your browser or as an app.
+
+*Coded by Valerija Morich*
+
+[Open it](https://sisyphus22.github.io/terrain-explorer/) · [Code](https://github.com/Sisyphus22/terrain-explorer)
+
+<table>
+<tr>
+<td width="110" align="center"><a href="https://sisyphus22.github.io/ModelDesk-BIM/"><img src="https://raw.githubusercontent.com/Sisyphus22/ModelDesk-BIM/main/crates/creabim-app/assets/logo/png/modeldesk-app-icon-256.png" width="88" alt="ModelDesk BIM icon"></a></td>
+<td>
+
+### [ModelDesk BIM](https://sisyphus22.github.io/ModelDesk-BIM/)
+A free, open-source BIM modeller for architects: model the building once in 3D, and its plans, sections, elevations, sheets, schedules and IFC follow on their own. A modified version of [CreaBIM](https://github.com/chopinregis/CreaBIM) by Regis Benoit Brice Nde Tene, shared under the GPL-3.0.
+
+[Open the website](https://sisyphus22.github.io/ModelDesk-BIM/) · [Download the app](https://github.com/Sisyphus22/ModelDesk-BIM/releases/latest) · [Code](https://github.com/Sisyphus22/ModelDesk-BIM)
+
+</td>
+</tr>
+</table>
+
 ### Draftline CAD, my drafting app for Windows
 
 <a href="https://sisyphus22.github.io/draftline.html"><img src="https://sisyphus22.github.io/media/draftline-app.png" width="640" alt="Draftline CAD, a drafting app for houses and interiors"></a>
@@ -14,20 +38,9 @@ Precise 2D drafting for houses and interiors, with graphic styles and 3D to see 
 
 [See Draftline](https://sisyphus22.github.io/draftline.html) · [Buy it on Gumroad](https://8052372790352.gumroad.com/l/wyjfgp)
 
-## My free apps
+## More free apps
 
 <table>
-<tr>
-<td width="110" align="center"><a href="https://github.com/Sisyphus22/terra-australis"><img src="https://raw.githubusercontent.com/Sisyphus22/terra-australis/main/app/img/icon-192.png" width="88" alt="Terra Australis icon"></a></td>
-<td>
-
-### [Terra Australis](https://github.com/Sisyphus22/terra-australis)
-A living atlas of Australian species. Click any spot on the map to see which plants and animals have been recorded around it, then open a species for photos, flowering times, size and fire response. Runs on your own computer.
-
-[Download](https://github.com/Sisyphus22/terra-australis/releases/latest) · [How to run it](https://github.com/Sisyphus22/terra-australis#get-it-running-windows) · [Code](https://github.com/Sisyphus22/terra-australis)
-
-</td>
-</tr>
 <tr>
 <td width="110" align="center"><a href="https://github.com/Sisyphus22/ember"><img src="https://raw.githubusercontent.com/Sisyphus22/ember/main/build/icon.png" width="88" alt="Ember icon"></a></td>
 <td>
@@ -40,13 +53,13 @@ A living 3D globe from open data: raise or lower the sea, see mountains rise, fo
 </td>
 </tr>
 <tr>
-<td width="110" align="center"><a href="https://sisyphus22.github.io/ModelDesk-BIM/"><img src="https://raw.githubusercontent.com/Sisyphus22/ModelDesk-BIM/main/crates/creabim-app/assets/logo/png/modeldesk-app-icon-256.png" width="88" alt="ModelDesk BIM icon"></a></td>
+<td width="110" align="center"><a href="https://github.com/Sisyphus22/terra-australis"><img src="https://raw.githubusercontent.com/Sisyphus22/terra-australis/main/app/img/icon-192.png" width="88" alt="Terra Australis icon"></a></td>
 <td>
 
-### [ModelDesk BIM](https://sisyphus22.github.io/ModelDesk-BIM/)
-A free, open-source BIM modeller for architects: model the building once in 3D, and its plans, sections, elevations, sheets, schedules and IFC follow on their own. A modified version of [CreaBIM](https://github.com/chopinregis/CreaBIM) by Regis Benoit Brice Nde Tene, shared under the GPL-3.0.
+### [Terra Australis](https://github.com/Sisyphus22/terra-australis)
+A living atlas of Australian species. Click any spot on the map to see which plants and animals have been recorded around it, then open a species for photos, flowering times, size and fire response. Runs on your own computer.
 
-[Open the website](https://sisyphus22.github.io/ModelDesk-BIM/) · [Download the app](https://github.com/Sisyphus22/ModelDesk-BIM/releases/latest) · [Code](https://github.com/Sisyphus22/ModelDesk-BIM)
+[Download](https://github.com/Sisyphus22/terra-australis/releases/latest) · [How to run it](https://github.com/Sisyphus22/terra-australis#get-it-running-windows) · [Code](https://github.com/Sisyphus22/terra-australis)
 
 </td>
 </tr>
