@@ -1,4 +1,4 @@
-# Hi, I'm Valeria 👋
+# Hi, I'm Valerija 👋
 
 I make history, folklore, nature and design apps with Claude. Most work right in your browser and as a free desktop app for **Windows, Mac and Linux**.
 
@@ -34,7 +34,7 @@ A free, open-source BIM modeller for architects: model the building once in 3D, 
 
 Precise 2D drafting for houses and interiors, with graphic styles and 3D to see it. Pay once: **$85 AUD** ($77.27 + GST).
 
-*Coded by Valeria Morich*
+*Coded by Valerija Morich*
 
 [See Draftline](https://sisyphus22.github.io/draftline.html) · [Buy it on Gumroad](https://8052372790352.gumroad.com/l/wyjfgp)
 
@@ -111,4 +111,4 @@ A glowing world map of legends, monsters and spirits, from the Turul and Bohemia
 
 ---
 
-© 2026 Valeria · All rights reserved · Made with Claude
+© 2026 Valerija · All rights reserved · Made with Claude
